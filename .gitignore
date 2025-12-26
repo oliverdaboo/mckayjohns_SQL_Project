@@ -1,0 +1,9 @@
+# Ignore the SQLite database file
+*.db
+
+# Ignore all CSV data files (keep your repo light)
+data/*.csv
+*.csv
+
+# Mac system files
+.DS_Store
